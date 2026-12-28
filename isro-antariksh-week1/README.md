@@ -12,7 +12,7 @@
 
 Topics: digital safety, lab safety basics, hardware, operating systems, files, and command-line navigation. `project_log.md` records only activities actually completed.
 
-Begin with [study_guide.md](study_guide.md). Try its self-check questions in your own words; they do not have supplied answers.
+Begin with [study_guide.md](study_guide.md). Its reference responses follow the self-check questions.
 
 ## Report screenshots
 

@@ -32,4 +32,4 @@ Use `int()` for whole numbers and `float()` for decimal numbers. If you enter so
 
 ## Before the exercises
 
-Read each prompt and hint, then write your own code in that file. Run one file at a time with Python. Do not replace the prompts with copied solutions; ask for a hint or submit your attempt for review if you get stuck.
+Each exercise file contains its prompt, a hint, and a reference implementation. Before running it, predict what it will do. Then run one file at a time with Python, explain each line in your own words, and try changing an input or value to see how the behavior changes.

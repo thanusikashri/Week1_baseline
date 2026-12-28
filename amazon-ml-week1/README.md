@@ -10,7 +10,7 @@
 
 ## Learning work
 
-We will cover variables, data types, and input/output, then work through five conditional and loop exercises in a Jupyter notebook. Exercise solutions are for the student to write; feedback will follow their attempts.
+This notebook covers variables, data types, and input/output, followed by five conditional and loop exercises. Each exercise now has a tutor-written reference solution; study it and try changing inputs to test your understanding.
 
 ## Report screenshots
 

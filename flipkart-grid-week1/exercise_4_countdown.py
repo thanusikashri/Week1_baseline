@@ -6,4 +6,10 @@ to 1, then print "Go!".
 Hint: a while loop needs a condition that eventually becomes false.
 """
 
-# Write your attempt below.
+countdown = int(input("Enter a positive whole number: "))
+
+while countdown > 0:
+	print(countdown)
+	countdown -= 1
+
+print("Go!")

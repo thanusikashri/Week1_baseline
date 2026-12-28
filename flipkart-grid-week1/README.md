@@ -10,7 +10,7 @@
 
 ## Learning work
 
-We will cover variables, data types, and input/output, then work through five different conditional and loop exercises in `.py` files. Exercise solutions are for the student to write; feedback will follow their attempts.
+The basics lesson covers variables, data types, and input/output. The five `.py` exercise files now include tutor-written reference solutions; study them and try changing inputs or thresholds to check your understanding.
 
 Start with [basics_lesson.md](basics_lesson.md), then try `exercise_1_score_feedback.py` through `exercise_5_restock_check.py` in order.
 

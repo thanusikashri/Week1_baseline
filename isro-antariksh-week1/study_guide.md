@@ -60,3 +60,11 @@ Answer in your own words; no answers are supplied here.
 3. What is the difference between a file name and a path?
 4. Which command shows your current folder? Which command lists its contents?
 5. Name two things you should never include in a screenshot shared for a report.
+
+## Reference responses
+
+1. Stop using damaged equipment and report it to the instructor. Do not use unfamiliar equipment until the instructor has explained the safe procedure.
+2. RAM holds active program data temporarily. An SSD or hard drive keeps files when the computer is off.
+3. A file name identifies an item; its path describes where it is stored.
+4. `Get-Location` shows the current folder. `Get-ChildItem` lists its contents.
+5. Do not show passwords or one-time codes, and keep private account details or personal files out of the image.

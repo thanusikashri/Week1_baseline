@@ -7,4 +7,13 @@ Assume the entered score is in the 0-to-100 range.
 Hint: convert the input to int, then compare it with if/elif/else.
 """
 
-# Write your attempt below.
+score = int(input("Enter your score (0-100): "))
+
+if score < 50:
+	feedback = "Beginning"
+elif score <= 79:
+	feedback = "Developing"
+else:
+	feedback = "Ready"
+
+print(feedback)
